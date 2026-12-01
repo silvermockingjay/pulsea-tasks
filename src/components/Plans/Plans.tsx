@@ -13,7 +13,7 @@ export function Plans({ plans, selectedPlanId, onChange }: PlansProps) {
       <h2 className="text-lg font-medium">Выберите тариф</h2>
       <div className="flex flex-col justify-start items-center gap-4 py-4 w-full">
         {plans.map((plan) => (
-          <div key={plan.id} className="w-full max-w-[480px]">
+          <div key={plan.id} className="w-full max-w-[480px] px-4">
             <input
               type="radio"
               id={plan.title}

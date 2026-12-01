@@ -26,10 +26,10 @@ export function ClientPage() {
   const status = checkStatus(client);
   const isActive = status === 'Активен';
   return (
-    <div className="w-2/5 flex flex-col gap-4">
+    <div className="w-full md:w-3/5 lg:w-2/5 flex flex-col gap-4 p-4">
       <div className="w-full flex flex-col">
         <ClientCard client={client} />
-        <div className="py-2 px-4 w-full flex flex-row justify-end items-center gap-4">
+        <div className="py-2 px-4 w-full flex md:flex-row flex-col justify-center md:justify-end items-center gap-4">
           {!isActive && (
             <p className="font-sans text-base text-zinc-500">Нет активного абонемента</p>
           )}
@@ -45,7 +45,7 @@ export function ClientPage() {
             selectedPlanId={selectedPlan}
             onChange={(e) => setSelectedPlan(Number(e.target.value))}
           />
-          <div className="py-2 px-4 w-full flex flex-row justify-end items-center gap-4">
+          <div className="py-2 px-4 w-full flex flex-row justify-center md:justify-end items-center gap-4">
             <Button isDisabled={selectedPlan === null} onClick={sellPlan}>
               Продать
             </Button>
