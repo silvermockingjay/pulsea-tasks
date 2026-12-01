@@ -13,8 +13,8 @@ export function Reception() {
       client.phone.replace(/[+\s\-()]/g, '').includes(query.replace(/[+\s\-()]/g, ''))
   );
   return (
-    <div className="w-2/5 p-4 flex flex-col gap-4">
-      <h1 className="font-sans text-black text-medium text-lg text-center">Клиенты</h1>
+    <div className=" w-full md:w-3/5 lg:w-2/5 p-4 flex flex-col gap-4">
+      <h1 className="font-sans text-black text-medium text-xl text-center">Клиенты</h1>
       <SearchBar
         placeholderTxt="Поиск по имени или номеру телефона"
         value={query}

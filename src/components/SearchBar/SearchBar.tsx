@@ -26,7 +26,7 @@ export function SearchBar({ placeholderTxt, value, onChange }: SearchBarProps) {
         placeholder={placeholderTxt}
         value={value}
         onChange={onChange}
-        className="w-full px-8 py-4 bg-zinc-100 hover:bg-zinc-300/50 placeholder-zinc-500 border-2 border-solid border-zinc-500 rounded-xl cursor-text focus:bg-white focus:border-emerald-700 focus:ring-4 focus:ring-emerald-100 outline-none"
+        className="w-full px-7 py-4 bg-zinc-100 hover:bg-zinc-300/50 placeholder-zinc-500 border-2 border-solid border-zinc-500 rounded-xl cursor-text focus:bg-white focus:border-emerald-700 focus:ring-4 focus:ring-emerald-100 outline-none"
       />
     </div>
   );
